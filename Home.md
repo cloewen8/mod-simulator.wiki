@@ -1,1 +1,4 @@
-Welcome to the mod-simulator wiki!
+Welcome to the Mod Simulator wiki!
+
+# Table of contents
+- [Scope](Scope)
